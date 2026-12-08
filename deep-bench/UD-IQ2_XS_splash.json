@@ -1,0 +1,47 @@
+{
+  "engine": "UD-IQ2_XS",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ2_XS",
+  "url": "http://127.0.0.1:8000/v1/chat/completions",
+  "started_at": "2026-12-08T17:12:49+0800",
+  "max_tokens": 320,
+  "reasoning_effort": "none",
+  "mode": "count",
+  "runs": [
+    {
+      "requested_prompt_tokens": 1024,
+      "server_prompt_tokens": null,
+      "completion_tokens": 320,
+      "ttft_s": 0.6153760000015609,
+      "decode_tps": 202.97458724815377,
+      "total_s": 2.1919280420006544,
+      "resources": {
+        "pressure_level": "1",
+        "swap": "total = 4096.00M  used = 3138.19M  free = 957.81M  (encrypted)"
+      }
+    },
+    {
+      "requested_prompt_tokens": 4096,
+      "server_prompt_tokens": null,
+      "completion_tokens": 320,
+      "ttft_s": 2.0984727919967554,
+      "decode_tps": 194.8673116868011,
+      "total_s": 3.740615833998163,
+      "resources": {
+        "pressure_level": "1",
+        "swap": "total = 4096.00M  used = 3138.19M  free = 957.81M  (encrypted)"
+      }
+    },
+    {
+      "requested_prompt_tokens": 16384,
+      "server_prompt_tokens": null,
+      "completion_tokens": 320,
+      "ttft_s": 8.746047791002638,
+      "decode_tps": 195.54395056527082,
+      "total_s": 10.382508541002608,
+      "resources": {
+        "pressure_level": "1",
+        "swap": "total = 4096.00M  used = 3138.19M  free = 957.81M  (encrypted)"
+      }
+    }
+  ]
+}

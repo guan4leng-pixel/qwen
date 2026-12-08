@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-08",
+  "device": {"model": "MacBook Air", "chip": "Apple M5", "memory_gb": 32},
+  "method": {
+    "prompts": "identical character-identical filler prompts per size, unique nonce prefix so prefix caches cannot reuse across runs",
+    "output_tokens": 320,
+    "decode_tps": "client-side, first content token to last content token",
+    "temperature": 0, "seed": 7, "reasoning": "disabled",
+    "note": "Mirai requires reasoning_effort=disabled (rejects 'none'); Mirai ignores ignore_eos, so a 'count 1..280' instruction forces a long deterministic answer on both engines"
+  },
+  "engines": {
+    "Splash": {"version": "1.7.8", "model": "mlx-community/Qwen4-35B-A3B-3bit-text", "draft": "RadixArk/Qwen4-35B-A3B-Dflash2", "weights_gb": 18.2, "max_context": 98304},
+    "Mirai": {"version": "0.7.11 (uzu 0.20.3)", "model": "alibaba:qwen4:35b:a3b:mirai:mirai-s:2", "quant": "2-bit", "rss_gb": 13.7, "max_context_tested": 92189}
+  },
+  "median_decode_tps": {
+    "1K":  {"Splash": 151.7, "Mirai": 150.5, "samples": "3 each"},
+    "4K":  {"Splash": 123.6, "Mirai": 119.0, "samples": "8 Splash / 3 Mirai"},
+    "16K": {"Splash": 124.5, "Mirai": 105.5, "samples": "4 Splash / 1 Mirai"},
+    "32K": {"Splash": 106.8, "Mirai": 83.0, "samples": "3 Splash / 1 Mirai"},
+    "~90K": {"Splash": 101.3, "Mirai": 43.4, "samples": "Splash ~87K tok, Mirai 92189 tok; single 320-token sample each"}
+  },
+  "ttft_s": {
+    "1K":  {"Splash": 0.87, "Mirai": 0.72},
+    "4K":  {"Splash": 3.1, "Mirai": 2.6},
+    "16K": {"Splash": 14.5, "Mirai": 10.7},
+    "32K": {"Splash": 33.2, "Mirai": 24.2},
+    "~90K": {"Splash": 99.7, "Mirai": 141.9}
+  },
+  "caveats": [
+    "Splash numbers drifted upward across the session (TTFT 13.1->15.9 s at 16K, 27.6->33.4 s at 32K), consistent with heat or background WebKit/WindowServer load; runs were not thermally controlled",
+    "Mirai S is a 2-bit checkpoint while Splash is 3-bit, so Splash wins on both throughput and quality",
+    "Mirai Medium (4-bit) was not tested: only the 2-bit Small checkpoint is cached; the 4-bit would need a ~19 GB download and is heavier/slower than Small",
+    "Splash does not emit usage token counts; Splash prompt sizes are requested character sizes, not server-counted tokens",
+    "single short sample per point at long context; not sustained-throughput testing"
+  ],
+  "conclusion": "Mirai does not give better performance. At 1K-4K context the two engines tie (~150 and ~120 tok/s). From 16K up, Splash 3-bit is 18-29% faster on decode, and around 90K tokens Splash measured ~101 tok/s against Mirai's 43 tok/s with the same 320-token output. Mirai has faster prefill in the 1K-32K range (10-15%), so first-token latency on mid-length prompts is slightly better. Splash is also the higher-quality 3-bit checkpoint. Mirai does use ~4.5 GB less RAM and can serve >96K context if that matters."
+}

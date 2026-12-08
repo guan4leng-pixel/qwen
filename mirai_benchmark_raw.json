@@ -1,0 +1,11 @@
+{
+  "status": "partial_invalid_benchmark",
+  "reason": "Initial run used incorrect SSE prefix parsing; corrected run used character-length prompts that tokenized to 360 and 2713 rather than requested 512 and 4096. Values are retained for diagnostics, not as final benchmark results.",
+  "model": "alibaba:qwen4:35b:a3b:mirai:mirai-s:2",
+  "corrected_run": {
+    "T01": {"server_prompt_tokens": 360, "completion_tokens": 32, "ttft_s_including_role_event": 0.382389542, "total_s": 1.296567792, "generation_tps_using_total_after_first_event": 35.00411435, "spec_verify_ct": 12, "response": "The ENIAC, completed in 1945, was one of the earliest general-purpose electronic digital computers and weighed approximately 30 tons."},
+    "T02": {"server_prompt_tokens": 2713, "completion_tokens": 25, "ttft_s_including_role_event": 0.001510708, "total_s": 2.591118167, "generation_tps_using_total_after_first_event": 9.65397281, "spec_verify_ct": 8, "response": "The ENIAC, completed in 1945, was one of the earliest general-purpose electronic digital computers."}
+  },
+  "resource_observations": {"memory_pressure_level": 1, "swap_used": "0.25M", "peak_server_rss_observed": "~13 GiB", "model_cache_allocated": "23G", "server_stopped": true},
+  "raw_sse_probe": {"prompt_tokens": 30, "completion_tokens": 7, "spec_verify_ct": 2, "response": "The answer is 4."}
+}

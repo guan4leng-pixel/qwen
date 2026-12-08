@@ -1,0 +1,241 @@
+{
+  "model": "mlx-community/Qwen4-35B-A3B-3bit-text",
+  "runs": [
+    {
+      "context": 16384,
+      "load_s": 11.0,
+      "prompt_tokens": 13926,
+      "models": {
+        "max_model_len": 16384,
+        "context_length": 16384
+      },
+      "accounts_gb": {
+        "splash_memory_account_bytes{account=\"fixed\",measure=\"floor\"}": 0.0,
+        "splash_memory_account_bytes{account=\"fixed\",measure=\"current\"}": 18.203,
+        "splash_memory_account_bytes{account=\"fixed\",measure=\"cap\"}": 18.203,
+        "splash_memory_account_bytes{account=\"kv\",measure=\"floor\"}": 0.0,
+        "splash_memory_account_bytes{account=\"kv\",measure=\"current\"}": 0.096,
+        "splash_memory_account_bytes{account=\"kv\",measure=\"cap\"}": 0.096,
+        "splash_memory_account_bytes{account=\"states\",measure=\"floor\"}": 0.0,
+        "splash_memory_account_bytes{account=\"states\",measure=\"current\"}": 0.142,
+        "splash_memory_account_bytes{account=\"states\",measure=\"cap\"}": 0.142,
+        "splash_memory_account_bytes{account=\"state_staging\",measure=\"floor\"}": 0.021,
+        "splash_memory_account_bytes{account=\"state_staging\",measure=\"current\"}": 0.021,
+        "splash_memory_account_bytes{account=\"state_staging\",measure=\"cap\"}": 0.021,
+        "splash_memory_account_bytes{account=\"hot_kv\",measure=\"floor\"}": 0.0,
+        "splash_memory_account_bytes{account=\"hot_kv\",measure=\"current\"}": 0.0,
+        "splash_memory_account_bytes{account=\"hot_kv\",measure=\"cap\"}": 0.511,
+        "splash_memory_account_bytes{account=\"kv_staging\",measure=\"floor\"}": 0.0,
+        "splash_memory_account_bytes{account=\"kv_staging\",measure=\"current\"}": 0.0,
+        "splash_memory_account_bytes{account=\"kv_staging\",measure=\"cap\"}": 0.0
+      },
+      "bench": {
+        "status": "ok",
+        "error": null,
+        "requested_prompt_tokens": 13926,
+        "prompt_tokens_server": 15013.0,
+        "completion_tokens": 87,
+        "client_ttft_s": 13.26,
+        "total_s": 15.313,
+        "client_decode_tps": 42.4,
+        "server_prefill_tps": 1165.847011,
+        "server_decode_tps": 61.28156418,
+        "server_decode_tokens": 125.0,
+        "kv_current_mb": 186.1,
+        "kv_cap_mb": 186.1,
+        "hot_kv_cap_mb": 511.2,
+        "states_mb": 224.8,
+        "pressure_level": 1.0,
+        "before": {
+          "level": "1",
+          "swap": "total = 1024.00M  used = 10.25M  free = 1013.75M  (encrypted)",
+          "free_pct": 28
+        },
+        "after": {
+          "level": "1",
+          "swap": "total = 1024.00M  used = 10.25M  free = 1013.75M  (encrypted)",
+          "free_pct": 27
+        },
+        "response": "Beacon: cobalt.\n\nThe log records 362 entries, each documenting a signal reception at a numbered station. The entries follow a consistent structure: a list of nouns (often color-named objects such as umber, onyx, beryl, jade, cobalt, amber, brent, feldspar, or similar gemstone/mineral terms) followed"
+      },
+      "status": "ok"
+    },
+    {
+      "context": 32768,
+      "load_s": 11.0,
+      "prompt_tokens": 27852,
+      "models": {
+        "max_model_len": 32768,
+        "context_length": 32768
+      },
+      "accounts_gb": {
+        "splash_memory_account_bytes{account=\"fixed\",measure=\"floor\"}": 0.0,
+        "splash_memory_account_bytes{account=\"fixed\",measure=\"current\"}": 18.203,
+        "splash_memory_account_bytes{account=\"fixed\",measure=\"cap\"}": 18.203,
+        "splash_memory_account_bytes{account=\"kv\",measure=\"floor\"}": 0.0,
+        "splash_memory_account_bytes{account=\"kv\",measure=\"current\"}": 0.096,
+        "splash_memory_account_bytes{account=\"kv\",measure=\"cap\"}": 0.096,
+        "splash_memory_account_bytes{account=\"states\",measure=\"floor\"}": 0.0,
+        "splash_memory_account_bytes{account=\"states\",measure=\"current\"}": 0.142,
+        "splash_memory_account_bytes{account=\"states\",measure=\"cap\"}": 0.142,
+        "splash_memory_account_bytes{account=\"state_staging\",measure=\"floor\"}": 0.021,
+        "splash_memory_account_bytes{account=\"state_staging\",measure=\"current\"}": 0.021,
+        "splash_memory_account_bytes{account=\"state_staging\",measure=\"cap\"}": 0.021,
+        "splash_memory_account_bytes{account=\"hot_kv\",measure=\"floor\"}": 0.0,
+        "splash_memory_account_bytes{account=\"hot_kv\",measure=\"current\"}": 0.0,
+        "splash_memory_account_bytes{account=\"hot_kv\",measure=\"cap\"}": 0.511,
+        "splash_memory_account_bytes{account=\"kv_staging\",measure=\"floor\"}": 0.0,
+        "splash_memory_account_bytes{account=\"kv_staging\",measure=\"current\"}": 0.0,
+        "splash_memory_account_bytes{account=\"kv_staging\",measure=\"cap\"}": 0.0
+      },
+      "bench": {
+        "status": "ok",
+        "error": null,
+        "requested_prompt_tokens": 27852,
+        "prompt_tokens_server": 29981.0,
+        "completion_tokens": 140,
+        "client_ttft_s": 32.78,
+        "total_s": 38.06,
+        "client_decode_tps": 26.5,
+        "server_prefill_tps": 927.7752562,
+        "server_decode_tps": 35.18555678,
+        "server_decode_tokens": 185.0,
+        "kv_current_mb": 367.0,
+        "kv_cap_mb": 367.0,
+        "hot_kv_cap_mb": 511.2,
+        "states_mb": 224.8,
+        "pressure_level": 1.0,
+        "before": {
+          "level": "1",
+          "swap": "total = 1024.00M  used = 10.25M  free = 1013.75M  (encrypted)",
+          "free_pct": 28
+        },
+        "after": {
+          "level": "1",
+          "swap": "total = 1024.00M  used = 10.25M  free = 1013.75M  (encrypted)",
+          "free_pct": 27
+        },
+        "response": "Beacon: cobalt.\n\nThe log records a long series of entries from numerous stations, each containing a sequence of words that appear to be randomly selected from a fixed vocabulary. The entries span from Entry 1 through Entry 722 (Entry 722 being the final entry in this excerpt). Each entry follows a c"
+      },
+      "status": "ok"
+    },
+    {
+      "context": 98304,
+      "load_s": 11.6,
+      "prompt_tokens": 83558,
+      "models": {
+        "max_model_len": 98304,
+        "context_length": 98304
+      },
+      "accounts_gb": {
+        "splash_memory_account_bytes{account=\"fixed\",measure=\"floor\"}": 0.0,
+        "splash_memory_account_bytes{account=\"fixed\",measure=\"current\"}": 18.203,
+        "splash_memory_account_bytes{account=\"fixed\",measure=\"cap\"}": 18.203,
+        "splash_memory_account_bytes{account=\"kv\",measure=\"floor\"}": 0.0,
+        "splash_memory_account_bytes{account=\"kv\",measure=\"current\"}": 0.096,
+        "splash_memory_account_bytes{account=\"kv\",measure=\"cap\"}": 0.096,
+        "splash_memory_account_bytes{account=\"states\",measure=\"floor\"}": 0.0,
+        "splash_memory_account_bytes{account=\"states\",measure=\"current\"}": 0.142,
+        "splash_memory_account_bytes{account=\"states\",measure=\"cap\"}": 0.142,
+        "splash_memory_account_bytes{account=\"state_staging\",measure=\"floor\"}": 0.021,
+        "splash_memory_account_bytes{account=\"state_staging\",measure=\"current\"}": 0.021,
+        "splash_memory_account_bytes{account=\"state_staging\",measure=\"cap\"}": 0.021,
+        "splash_memory_account_bytes{account=\"hot_kv\",measure=\"floor\"}": 0.0,
+        "splash_memory_account_bytes{account=\"hot_kv\",measure=\"current\"}": 0.0,
+        "splash_memory_account_bytes{account=\"hot_kv\",measure=\"cap\"}": 0.511,
+        "splash_memory_account_bytes{account=\"kv_staging\",measure=\"floor\"}": 0.0,
+        "splash_memory_account_bytes{account=\"kv_staging\",measure=\"current\"}": 0.0,
+        "splash_memory_account_bytes{account=\"kv_staging\",measure=\"cap\"}": 0.0
+      },
+      "bench": {
+        "status": "ok",
+        "error": null,
+        "requested_prompt_tokens": 83558,
+        "prompt_tokens_server": 90509.0,
+        "completion_tokens": 80,
+        "client_ttft_s": 210.736,
+        "total_s": 215.777,
+        "client_decode_tps": 15.9,
+        "server_prefill_tps": 430.8570174,
+        "server_decode_tps": 51.09402461,
+        "server_decode_tokens": 256.0,
+        "kv_current_mb": 1090.5,
+        "kv_cap_mb": 1090.5,
+        "hot_kv_cap_mb": 511.2,
+        "states_mb": 224.8,
+        "pressure_level": 1.0,
+        "before": {
+          "level": "1",
+          "swap": "total = 1024.00M  used = 10.25M  free = 1013.75M  (encrypted)",
+          "free_pct": 28
+        },
+        "after": {
+          "level": "1",
+          "swap": "total = 1024.00M  used = 10.25M  free = 1013.75M  (encrypted)",
+          "free_pct": 24
+        },
+        "response": "Beacon: cobalt.\n\nThe log records a long series of entries from numerous stations, each containing a sequence of color words such as \"saffron,\" \"velvet,\" \"ember,\" \"plume,\" \"delta,\" \"heath,\" \"ledger,\" \"fjord,\" \"gorse,\" \"hearth,\" \"hearth,\" \"hearth,\" \"hearth,\" \"hearth,\" \"hearth,\" \"hearth,\" \"hearth,\" \"he"
+      },
+      "status": "ok"
+    },
+    {
+      "context": 131072,
+      "load_s": 11.0,
+      "prompt_tokens": 111411,
+      "models": {
+        "max_model_len": 131072,
+        "context_length": 131072
+      },
+      "accounts_gb": {
+        "splash_memory_account_bytes{account=\"fixed\",measure=\"floor\"}": 0.0,
+        "splash_memory_account_bytes{account=\"fixed\",measure=\"current\"}": 18.203,
+        "splash_memory_account_bytes{account=\"fixed\",measure=\"cap\"}": 18.203,
+        "splash_memory_account_bytes{account=\"kv\",measure=\"floor\"}": 0.0,
+        "splash_memory_account_bytes{account=\"kv\",measure=\"current\"}": 0.096,
+        "splash_memory_account_bytes{account=\"kv\",measure=\"cap\"}": 0.096,
+        "splash_memory_account_bytes{account=\"states\",measure=\"floor\"}": 0.0,
+        "splash_memory_account_bytes{account=\"states\",measure=\"current\"}": 0.142,
+        "splash_memory_account_bytes{account=\"states\",measure=\"cap\"}": 0.142,
+        "splash_memory_account_bytes{account=\"state_staging\",measure=\"floor\"}": 0.021,
+        "splash_memory_account_bytes{account=\"state_staging\",measure=\"current\"}": 0.021,
+        "splash_memory_account_bytes{account=\"state_staging\",measure=\"cap\"}": 0.021,
+        "splash_memory_account_bytes{account=\"hot_kv\",measure=\"floor\"}": 0.0,
+        "splash_memory_account_bytes{account=\"hot_kv\",measure=\"current\"}": 0.0,
+        "splash_memory_account_bytes{account=\"hot_kv\",measure=\"cap\"}": 0.511,
+        "splash_memory_account_bytes{account=\"kv_staging\",measure=\"floor\"}": 0.0,
+        "splash_memory_account_bytes{account=\"kv_staging\",measure=\"current\"}": 0.0,
+        "splash_memory_account_bytes{account=\"kv_staging\",measure=\"cap\"}": 0.0
+      },
+      "bench": {
+        "status": "ok",
+        "error": null,
+        "requested_prompt_tokens": 111411,
+        "prompt_tokens_server": 121019.0,
+        "completion_tokens": 101,
+        "client_ttft_s": 232.356,
+        "total_s": 237.468,
+        "client_decode_tps": 19.8,
+        "server_prefill_tps": 522.5242951,
+        "server_decode_tps": 27.34387884,
+        "server_decode_tokens": 139.0,
+        "kv_current_mb": 1361.8,
+        "kv_cap_mb": 1361.8,
+        "hot_kv_cap_mb": 511.2,
+        "states_mb": 224.8,
+        "pressure_level": 1.0,
+        "before": {
+          "level": "1",
+          "swap": "total = 1024.00M  used = 10.25M  free = 1013.75M  (encrypted)",
+          "free_pct": 27
+        },
+        "after": {
+          "level": "1",
+          "swap": "total = 1024.00M  used = 10.25M  free = 1013.75M  (encrypted)",
+          "free_pct": 24
+        },
+        "response": "Beacon: cobalt.\n\nThis log records 2879 entries captured near numerous stations, each identified by a four-digit station number. The entries follow a consistent structure: a sequence of color words (drawn from a repeating palette including cobalt, umber, saffron, ivory, zephyr, etc.) followed by the "
+      },
+      "status": "ok"
+    }
+  ]
+}

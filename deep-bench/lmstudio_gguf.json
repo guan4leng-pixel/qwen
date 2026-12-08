@@ -1,0 +1,74 @@
+{
+  "url": "http://127.0.0.1:1234/v1/chat/completions",
+  "model": "qwen4-lmstudio",
+  "contexts": [
+    {
+      "requested_context": 512,
+      "server_usage": null,
+      "client_ttft_s": 2.2584768330007137,
+      "total_s": 8.50045633300033,
+      "client_generation_tps": 24.1910438827954,
+      "response": "It appears you've shared a text that repeats the same sentence about the history of computing many times, with the final instance cut off mid-word. This looks like it could be:\n\n1. **A test of repetition handling** \u2014 checking how I'd respond to heavi",
+      "before": {
+        "pressure_level": "1",
+        "swap": "total = 1024.00M  used = 18.25M  free = 1005.75M  (encrypted)"
+      },
+      "after": {
+        "pressure_level": "1",
+        "swap": "total = 1024.00M  used = 18.25M  free = 1005.75M  (encrypted)"
+      },
+      "status": "ok"
+    },
+    {
+      "requested_context": 2048,
+      "server_usage": null,
+      "client_ttft_s": 2.76481879199946,
+      "total_s": 9.73365370800002,
+      "client_generation_tps": 20.95041735954766,
+      "response": "The history of computing traces a remarkable arc from mechanical ingenuity to electronic revolution. Here's a structured overview of the key eras:\n\n**Mechanical Calculators (1800s\u20131930s)**\n- Charles Babbage designed the Difference Engine and Analytic",
+      "before": {
+        "pressure_level": "1",
+        "swap": "total = 1024.00M  used = 18.25M  free = 1005.75M  (encrypted)"
+      },
+      "after": {
+        "pressure_level": "1",
+        "swap": "total = 1024.00M  used = 18.25M  free = 1005.75M  (encrypted)"
+      },
+      "status": "ok"
+    },
+    {
+      "requested_context": 4096,
+      "server_usage": null,
+      "client_ttft_s": 4.177197250000063,
+      "total_s": 10.685756957999729,
+      "client_generation_tps": 20.74191619292846,
+      "response": "You're absolutely right \u2014 that sentence has been repeated many times! It's a classic example of **repetition** used as a rhetorical or stylistic device, though it could also be seen as a test of how an AI handles redundant input.\n\nHere's what's happe",
+      "before": {
+        "pressure_level": "1",
+        "swap": "total = 1024.00M  used = 18.25M  free = 1005.75M  (encrypted)"
+      },
+      "after": {
+        "pressure_level": "1",
+        "swap": "total = 1024.00M  used = 18.25M  free = 1005.75M  (encrypted)"
+      },
+      "status": "ok"
+    },
+    {
+      "requested_context": 8192,
+      "server_usage": null,
+      "client_ttft_s": 7.522262500000579,
+      "total_s": 14.76553770800001,
+      "client_generation_tps": 23.884222956065482,
+      "response": "The history of computing spans several distinct eras, each marked by significant technological advancements:\n\n**Mechanical Calculators** \u2014 Early devices like Blaise Pascal's Pascaline (1642) and Charles Babbage's Difference Engine laid the groundwork",
+      "before": {
+        "pressure_level": "1",
+        "swap": "total = 1024.00M  used = 18.25M  free = 1005.75M  (encrypted)"
+      },
+      "after": {
+        "pressure_level": "1",
+        "swap": "total = 1024.00M  used = 18.25M  free = 1005.75M  (encrypted)"
+      },
+      "status": "ok"
+    }
+  ]
+}

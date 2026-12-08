@@ -1,0 +1,23 @@
+{
+  "engine": "Splash-90K",
+  "model": "mlx-community/Qwen4-35B-A3B-3bit-text",
+  "url": "http://127.0.0.1:8000/v1/chat/completions",
+  "started_at": "2026-12-08T15:47:01+0800",
+  "max_tokens": 64,
+  "reasoning_effort": "none",
+  "mode": "count",
+  "runs": [
+    {
+      "requested_prompt_tokens": 98304,
+      "server_prompt_tokens": null,
+      "completion_tokens": 64,
+      "ttft_s": 99.71369512500132,
+      "decode_tps": 115.85148496365963,
+      "total_s": 100.26612654200107,
+      "resources": {
+        "pressure_level": "1",
+        "swap": "total = 1024.00M  used = 10.25M  free = 1013.75M  (encrypted)"
+      }
+    }
+  ]
+}

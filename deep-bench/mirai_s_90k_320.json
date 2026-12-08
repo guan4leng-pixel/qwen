@@ -1,0 +1,23 @@
+{
+  "engine": "Mirai-S-90K-320",
+  "model": "alibaba:qwen4:35b:a3b:mirai:mirai-s:2",
+  "url": "http://127.0.0.1:8000/v1/chat/completions",
+  "started_at": "2026-12-08T15:51:06+0800",
+  "max_tokens": 320,
+  "reasoning_effort": "disabled",
+  "mode": "count",
+  "runs": [
+    {
+      "requested_prompt_tokens": 140288,
+      "server_prompt_tokens": 92190,
+      "completion_tokens": 320,
+      "ttft_s": 146.7432422089987,
+      "decode_tps": 43.41203490785979,
+      "total_s": 154.11447004199908,
+      "resources": {
+        "pressure_level": "1",
+        "swap": "total = 2048.00M  used = 813.12M  free = 1234.88M  (encrypted)"
+      }
+    }
+  ]
+}

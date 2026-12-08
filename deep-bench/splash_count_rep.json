@@ -1,0 +1,71 @@
+{
+  "engine": "Splash-3bit-count-rep",
+  "model": "mlx-community/Qwen4-35B-A3B-3bit-text",
+  "url": "http://127.0.0.1:8000/v1/chat/completions",
+  "started_at": "2026-12-08T15:37:23+0800",
+  "max_tokens": 320,
+  "reasoning_effort": "none",
+  "mode": "count",
+  "runs": [
+    {
+      "requested_prompt_tokens": 4096,
+      "server_prompt_tokens": null,
+      "completion_tokens": 320,
+      "ttft_s": 3.655990291999842,
+      "decode_tps": 126.80367076816687,
+      "total_s": 6.179576541999268,
+      "resources": {
+        "pressure_level": "1",
+        "swap": "total = 1024.00M  used = 10.25M  free = 1013.75M  (encrypted)"
+      }
+    },
+    {
+      "requested_prompt_tokens": 4096,
+      "server_prompt_tokens": null,
+      "completion_tokens": 320,
+      "ttft_s": 3.5825017079987447,
+      "decode_tps": 33.63777740930656,
+      "total_s": 13.095615374999397,
+      "resources": {
+        "pressure_level": "1",
+        "swap": "total = 1024.00M  used = 10.25M  free = 1013.75M  (encrypted)"
+      }
+    },
+    {
+      "requested_prompt_tokens": 4096,
+      "server_prompt_tokens": null,
+      "completion_tokens": 320,
+      "ttft_s": 3.816389749999871,
+      "decode_tps": 125.53015449265851,
+      "total_s": 6.365578040999026,
+      "resources": {
+        "pressure_level": "1",
+        "swap": "total = 1024.00M  used = 10.25M  free = 1013.75M  (encrypted)"
+      }
+    },
+    {
+      "requested_prompt_tokens": 4096,
+      "server_prompt_tokens": null,
+      "completion_tokens": 320,
+      "ttft_s": 3.6892291250005655,
+      "decode_tps": 124.02886849430132,
+      "total_s": 6.269273625001006,
+      "resources": {
+        "pressure_level": "1",
+        "swap": "total = 1024.00M  used = 10.25M  free = 1013.75M  (encrypted)"
+      }
+    },
+    {
+      "requested_prompt_tokens": 4096,
+      "server_prompt_tokens": null,
+      "completion_tokens": 320,
+      "ttft_s": 3.7876297920010984,
+      "decode_tps": 123.10370802907062,
+      "total_s": 6.387064083000951,
+      "resources": {
+        "pressure_level": "1",
+        "swap": "total = 1024.00M  used = 10.25M  free = 1013.75M  (encrypted)"
+      }
+    }
+  ]
+}

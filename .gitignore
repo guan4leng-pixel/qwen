@@ -1,0 +1,14 @@
+# Heavy / generated data
+models/
+.venv-mlx-bench/
+omlx-bench-data/
+__pycache__/
+*.pyc
+
+# Session / tooling state
+.qwen/
+
+# Logs and transient benchmark noise
+*.log
+*.err
+*.out

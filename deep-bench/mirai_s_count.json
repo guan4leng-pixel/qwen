@@ -1,0 +1,107 @@
+{
+  "engine": "Mirai-S-count",
+  "model": "alibaba:qwen4:35b:a3b:mirai:mirai-s:2",
+  "url": "http://127.0.0.1:8000/v1/chat/completions",
+  "started_at": "2026-12-08T15:34:09+0800",
+  "max_tokens": 320,
+  "reasoning_effort": "disabled",
+  "mode": "count",
+  "runs": [
+    {
+      "requested_prompt_tokens": 1024,
+      "server_prompt_tokens": 730,
+      "completion_tokens": 320,
+      "ttft_s": 0.8183632920008677,
+      "decode_tps": 154.06347534010166,
+      "total_s": 2.895429250000234,
+      "resources": {
+        "pressure_level": "1",
+        "swap": "total = 1024.00M  used = 10.25M  free = 1013.75M  (encrypted)"
+      }
+    },
+    {
+      "requested_prompt_tokens": 1024,
+      "server_prompt_tokens": 731,
+      "completion_tokens": 320,
+      "ttft_s": 0.7222141670008568,
+      "decode_tps": 150.53526168769537,
+      "total_s": 2.8479619579993596,
+      "resources": {
+        "pressure_level": "1",
+        "swap": "total = 1024.00M  used = 10.25M  free = 1013.75M  (encrypted)"
+      }
+    },
+    {
+      "requested_prompt_tokens": 1024,
+      "server_prompt_tokens": 732,
+      "completion_tokens": 320,
+      "ttft_s": 0.9752133330002835,
+      "decode_tps": 123.672067169106,
+      "total_s": 3.5627014159999817,
+      "resources": {
+        "pressure_level": "1",
+        "swap": "total = 1024.00M  used = 10.25M  free = 1013.75M  (encrypted)"
+      }
+    },
+    {
+      "requested_prompt_tokens": 4096,
+      "server_prompt_tokens": 2748,
+      "completion_tokens": 320,
+      "ttft_s": 2.590025457999218,
+      "decode_tps": 129.33972456207098,
+      "total_s": 5.0641299999988405,
+      "resources": {
+        "pressure_level": "1",
+        "swap": "total = 1024.00M  used = 10.25M  free = 1013.75M  (encrypted)"
+      }
+    },
+    {
+      "requested_prompt_tokens": 4096,
+      "server_prompt_tokens": 2749,
+      "completion_tokens": 320,
+      "ttft_s": 2.7120934999984456,
+      "decode_tps": 118.99944521228845,
+      "total_s": 5.401181666999037,
+      "resources": {
+        "pressure_level": "1",
+        "swap": "total = 1024.00M  used = 10.25M  free = 1013.75M  (encrypted)"
+      }
+    },
+    {
+      "requested_prompt_tokens": 4096,
+      "server_prompt_tokens": 2748,
+      "completion_tokens": 320,
+      "ttft_s": 2.711844374998691,
+      "decode_tps": 118.74990675812914,
+      "total_s": 5.406583332998707,
+      "resources": {
+        "pressure_level": "1",
+        "swap": "total = 1024.00M  used = 10.25M  free = 1013.75M  (encrypted)"
+      }
+    },
+    {
+      "requested_prompt_tokens": 16384,
+      "server_prompt_tokens": 10820,
+      "completion_tokens": 320,
+      "ttft_s": 10.735539708999568,
+      "decode_tps": 105.46323014184182,
+      "total_s": 13.769772583998929,
+      "resources": {
+        "pressure_level": "1",
+        "swap": "total = 1024.00M  used = 10.25M  free = 1013.75M  (encrypted)"
+      }
+    },
+    {
+      "requested_prompt_tokens": 32768,
+      "server_prompt_tokens": 21578,
+      "completion_tokens": 320,
+      "ttft_s": 24.236847707999914,
+      "decode_tps": 82.99449049502512,
+      "total_s": 28.092525333000594,
+      "resources": {
+        "pressure_level": "1",
+        "swap": "total = 1024.00M  used = 10.25M  free = 1013.75M  (encrypted)"
+      }
+    }
+  ]
+}
