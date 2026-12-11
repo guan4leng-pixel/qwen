@@ -41,7 +41,16 @@ args[args.index('--model') + 1] = model
 with open(path, 'wb') as f:
     plistlib.dump(config, f, sort_keys=False)
 PY
-    launchctl bootstrap "gui/${UID_NUM}" "$SPLASH_PLIST"
+    for attempt in 1 2 3 4 5; do
+      if launchctl bootstrap "gui/${UID_NUM}" "$SPLASH_PLIST"; then
+        break
+      fi
+      if [ "$attempt" -eq 5 ]; then
+        echo "Failed to load Splash launchd job after 5 attempts." >&2
+        exit 1
+      fi
+      sleep 1
+    done
     echo "Starting $variant on :8000 ..."
     wait_up "$model" && echo "Ready. In Qwen Code use /model to select $variant."
     ;;
